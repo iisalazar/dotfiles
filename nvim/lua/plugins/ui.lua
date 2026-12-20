@@ -1,13 +1,12 @@
 return {
   {
-    "rose-pine/neovim",
-    name = "rose-pine",
+    "navarasu/onedark.nvim",
     lazy = false,
     priority = 1000,
-    opts = { styles = { transparency = true } },
+    opts = { style = "dark", transparent = true },
   },
   {
     "LazyVim/LazyVim",
-    opts = { colorscheme = "rose-pine" },
+    opts = { colorscheme = "onedark" },
   },
 }
